@@ -29,7 +29,7 @@ function anyFunction(code)
 
 
 The second issue is that the performance costs could be high.
-The solution for that is an indirect call of the _**eval**_ function: 
+The solution for that is an indirect call: 
 ```javascript
 (0,eval)(code);
 ```
