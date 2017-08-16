@@ -61,12 +61,17 @@ and
 (code)
                     </pre>
                 </td> 
-                <td>Is the argument of the function _**eval**_(or any other function)</td>
+                <td>Is the argument of the function <strong><i>eval</i></strong>(or any other function)</td>
         </tr>
        
 </table>
 
+## Content
+The user interaction part should look like the content as seen below by starting "**index.html**" in a web browser.
 
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-function-eval-/blob/master/wiki_images/Figure1.JPG)
 
+Within the textarea, Javascript code could be included/written and by pressing the "COMPILE" button it will be performed!
+As a standard code value within the textarea an indirect eval call is implemented as should be seen in the picture above.
 
-STILL IN WORK!
+Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
