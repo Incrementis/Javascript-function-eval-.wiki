@@ -72,6 +72,6 @@ The user interaction part should look like the content as seen below by starting
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-function-eval-/blob/master/wiki_images/Figure1.JPG)
 
 Within the textarea, Javascript code could be included/written and by pressing the "_COMPILE_" button it will be performed!
-As a standard code value within the textarea an indirect eval call is implemented as should be seen in the picture above.
+As a standard code value within the textarea an indirect _**eval**_ call is implemented as should be seen in the picture above.
 
 Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
