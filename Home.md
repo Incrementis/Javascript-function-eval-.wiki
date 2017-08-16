@@ -33,6 +33,34 @@ The solution for that is an indirect call:
 ```javascript
 (0,eval)(code);
 ```
+It seems the listing above is just one example for an indirect _**eval**_ call.
+The syntax could be read as follows:
 
+<table>
+         <tr>
+                <th>Code Part</th>
+                <th>Explanation</th>
+        </tr>
+        <tr>
+                <td><pre lang = "javascript">
+(0,eval)
+                    </pre> 
+                </td>
+                <td>
+Follows the rule regarding to the 
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comma_Operator">comma operator</a> 
+and 
+<a href="http://perfectionkills.com/global-eval-what-are-the-options/#indirect_eval_call_examples"> evaluates to a value </a>
+               </td>
+        </tr>
+        <tr>
+                <td><pre lang = "javascript">
+(code)
+                    </pre>
+                </td> 
+                <td>Is the argument of the function eval (or any other function)</td>
+        </tr>
+       
+</table>
 
 STILL IN WORK!
