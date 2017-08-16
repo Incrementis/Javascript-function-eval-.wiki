@@ -10,7 +10,10 @@ eval
 );
 ```
 The example above is a direct call of the function _**eval**_ and it could bring with its use some disadvantages.
-One is the ability to change code within the scope of a function in which _**eval**_ is used. For avoiding that, one could use [**strict mode**](https://github.com/Incrementis/Javascript-strict-mode-/wiki) it seems or wrap _**eval**_ in a nested function:
+
+&#x1F4D9;One is the ability/abuse to change code within the scope of a function in which _**eval**_ is used.
+
+For avoiding that, one could use [**strict mode**](https://github.com/Incrementis/Javascript-strict-mode-/wiki) it seems or wrap _**eval**_ in a nested function:
 
 ```javascript
 function anyFunction(code)
@@ -28,7 +31,7 @@ function anyFunction(code)
 ```
 
 
-The second issue is that the performance costs could be high.
+&#x1F4D9;The second issue is that the performance costs could be high.
 The solution for that is an indirect call: 
 ```javascript
 (0,eval)(code);
