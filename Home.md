@@ -2,6 +2,8 @@
 
 <sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
 
+[:arrow_backward: PREVIOUS PROJECT](https://github.com/Incrementis/Javascript-block-local-function-declarations-/wiki)|
+[NEXT PROJECT  :arrow_forward: ](https://github.com/Incrementis/Javascript-function-method-constructor-call-/wiki)
 ***
 
 Javascript´s [_**eval**_](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/Global_Objects/eval) function takes a string as an argument. This string can contain Javascript code which will be performed:
